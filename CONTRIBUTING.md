@@ -8,7 +8,7 @@ Thank you for your interest in contributing to `think`.
 |------|----------------|---------|
 | Git | 2.x | [git-scm.com](https://git-scm.com) |
 | Python | 3.12 | Used by the repository-owned release checks |
-| APM CLI | 0.29.0 (see `APM_VERSION` in CI) | CI verifies the pinned release archive checksum; pin the same version locally |
+| APM CLI | 0.39.4 (see `APM_VERSION` in CI) | CI verifies the pinned release archive checksum; pin the same version locally |
 
 ## Consumer install internals
 
@@ -16,7 +16,7 @@ Public consumers install only from the Atlas marketplace (`think@atlas`).
 `--name atlas` is required so the package resolves as `think@atlas`.
 
 Tagged Git and local checkout installs are contributor and release-validation
-internals. Think is validated with APM CLI 0.29.0 against the shared
+internals. Think is validated with APM CLI 0.39.4 against the shared
 `agent-skills` target and the stable Claude, Codex, Copilot, Cursor, Gemini,
 Grok Build, Kiro, OpenCode, and Windsurf targets:
 

@@ -135,7 +135,7 @@ class SourceContractTests(unittest.TestCase):
         self.assertNotIn("microsoft/apm-action", ci)
         self.assertEqual(ci.count("uses: ./.github/actions/setup-apm"), 2)
         self.assertIn(
-            'APM_LINUX_X64_SHA256: "53c98c50f436a8b5ac1d6a3cf443f94d29ed1e5385af52859cf1b1b512f71578"',
+            'APM_LINUX_X64_SHA256: "ecc3662ded71e3edf4ce667433139fded71f00c1a6a29f57e074001d8b3f4948"',
             ci,
         )
         self.assertLess(setup.index("sha256sum"), setup.index("tar -xzf"))
@@ -168,7 +168,7 @@ class SourceContractTests(unittest.TestCase):
             ).group(1),
             re.search(r"Think is validated with APM CLI ([^ ]+)", contributing).group(1),
         }
-        self.assertEqual(versions, {"0.29.0"})
+        self.assertEqual(versions, {"0.39.4"})
 
 
 if __name__ == "__main__":
